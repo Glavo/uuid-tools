@@ -15,7 +15,7 @@ plugins {
     id("signing")
     id("io.github.gradle-nexus.publish-plugin") version "2.0.0"
     id("org.glavo.load-maven-publish-properties") version "0.1.0"
-    id("org.teavm") version "0.14.0"
+    id("org.teavm") version "0.17.0"
     id("org.glavo.gradle-wrapper-neo") version "0.4.0"
 }
 
@@ -27,7 +27,7 @@ repositories {
     mavenCentral()
 }
 
-val teavmVersion = "0.14.0"
+val teavmVersion = "0.17.0"
 val mainSourceSet = sourceSets["main"]
 
 val teavmSourceSet = sourceSets.getByName("teavm").apply {
